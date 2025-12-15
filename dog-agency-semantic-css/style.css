@@ -1,0 +1,47 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    letter-spacing: 0.5px;
+    padding: 20px;
+}
+h1 {
+    font-size: 40px;
+    margin-bottom: 40px;
+    margin-top: 40px;
+    color: cadetblue;
+    font-style: bold;
+    text-align: center;
+    background-color: azure;
+}
+.hero {
+    margin-bottom: 1rem ;
+}
+h2 {
+    text-align: center;
+    color: olivedrab;
+    margin-bottom: 1.5rem;
+}
+section {
+    margin-bottom: 20px;
+}
+.last-li {
+    margin-bottom: 40px;
+}
+.dog-pics {
+    background-color: azure;
+}
+form {
+    background-color: beige;
+
+}
+li{
+    margin: 15px;
+    margin-top: 30px;
+    text-align: center;
+    font-style: oblique;
+    list-style: none;
+} 
