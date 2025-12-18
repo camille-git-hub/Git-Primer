@@ -61,3 +61,15 @@ section.hero {
     margin-top: 20px;
     text-align: justify;
 }
+@media only screen and (min-width: 400px) {
+    body {
+        width: 100%;
+        margin: 0 auto;
+    }
+}
+@media only screen and (min-width: 900px) {
+    body {
+        width: 900px;
+        margin: 0 auto;
+    }
+}

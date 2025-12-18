@@ -11,14 +11,16 @@ body {
 h1 {
     font-size: 40px;
     margin-bottom: 40px;
-    margin-top: 40px;
-    color: cadetblue;
+    margin-top: 10px;
+    color: coral;    
     font-style: bold;
     text-align: center;
-    background-color: azure;
 }
 .hero {
-    margin-bottom: 1rem ;
+    margin-bottom: 1rem;
+    background-color: azure;
+    text-align: center;
+    padding: 20px;
 }
 h2 {
     text-align: center;
@@ -31,17 +33,79 @@ section {
 .last-li {
     margin-bottom: 40px;
 }
-.dog-pics {
+#dog-pics {
     background-color: azure;
 }
-form {
-    background-color: beige;
 
+form input, form textarea {
+    background-color: beige;
+    border: none;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    width: 100%;
 }
-li{
+form button {
+    background-color: coral;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+li {
     margin: 15px;
-    margin-top: 30px;
-    text-align: center;
+    margin-top: 10px;
+    text-align: left;
     font-style: oblique;
-    list-style: none;
+    list-style-type: inherit;
 } 
+
+ul {
+    padding: 20px;
+    margin-bottom: 40px;
+    background-color: lavenderblush;
+    border-radius: 10px;
+}
+
+#dog-pics img {
+    width: 120px;
+    overflow: hidden;
+    border-radius: 0.5rem;
+    box-shadow: 0 0.1rem 0.5rem rgba(0, 0, 0, 0.1);
+    margin: 1rem;
+    display: inline-block;
+    cursor: pointer;
+}
+footer {
+    text-align: center;
+    font-size: 14px;
+    color: gray;
+    margin-top: 40px;
+}   
+
+@media only screen and (min-width: 400px) {
+    #dog-pics img {
+        display: inline-block;
+        width: 18rem;
+        height: 16rem;
+        margin: 1rem;
+    }
+    #dog-pics {
+        margin: 0 auto;
+        width: 100%;
+    }
+}
+@media only screen and (min-width: 900px) {
+    #dog-pics img {
+        display: inline-block;
+        width: 22rem;
+        height: 18rem;
+        margin: 1rem;
+    }
+    #dog-pics {
+        margin: 0 auto;
+        width: 80%;
+    }
+}
